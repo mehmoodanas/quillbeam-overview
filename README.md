@@ -1,0 +1,30 @@
+# Quillbeam
+
+My SEO and AEO agency project.
+
+**Live website:** https://quillbeam.netlify.app
+
+This repository is an overview. The source code is private because the application is used with real business data.
+
+## What it includes
+
+- A public website, available in 48 languages, with contact and portal access forms
+- A client portal
+- A team dashboard for projects, tasks, deliverables and reports
+- A weekly report sent by email
+
+## The seven software agents
+
+The agents follow fixed rules. They do not use an AI model.
+
+1. Business development
+2. SEO research
+3. AEO research
+4. Client success assistant
+5. Reporting assistant
+6. Manager assistant
+7. HR assistant
+
+## Built with
+
+Next.js, Supabase and Netlify.
