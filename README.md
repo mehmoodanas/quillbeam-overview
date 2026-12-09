@@ -28,3 +28,12 @@ The agents follow fixed rules. They do not use an AI model.
 ## Built with
 
 Next.js, Supabase and Netlify.
+
+## Code samples
+
+The full code is private. Two small, readable samples are here so the rules can be checked:
+
+- `code-samples/seo-agent-rule.ts`: how the SEO research agent turns records into findings.
+- `code-samples/manager.ts`: how the manager assistant turns findings into tasks.
+
+`.installed.json` is a short record of the seven agents, what each one does, and how the daily run and report work.

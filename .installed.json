@@ -1,0 +1,23 @@
+{
+  "schema": "quillbeam-agent-receipt/1",
+  "agency": "Quillbeam (SEO and AEO agency)",
+  "note": "Quillbeam's agents are written into the application itself. They were not installed from the ai-employees kits, so this receipt is a hand-written record in a similar shape. For the kit-based version of this assignment see the LocalLift AI repository.",
+  "app_version": "0.1.0",
+  "recorded_on": "2026-12-09",
+  "agent_type": "rule-based (fixed rules, no AI model)",
+  "agents": [
+    { "key": "business_development", "name": "Business development", "does": "Reviews leads and outreach drafts and flags follow-ups that are due" },
+    { "key": "seo_research", "name": "SEO research", "does": "Flags clients with no recent SEO audit or with open high-severity findings" },
+    { "key": "aeo_research", "name": "AEO research", "does": "Checks how often clients are mentioned in AI answers compared with competitors" },
+    { "key": "client_success_assistant", "name": "Client success assistant", "does": "Flags client requests that are waiting too long" },
+    { "key": "reporting_assistant", "name": "Reporting assistant", "does": "Flags missing daily reports and agency reports" },
+    { "key": "manager_assistant", "name": "Manager assistant", "does": "Turns findings from the other agents into tasks for the right people" },
+    { "key": "hr_assistant", "name": "HR assistant", "does": "Flags training, contract, leave and checklist items that need attention" }
+  ],
+  "daily_run": "Each agent reads records, applies its rules, and returns findings. The manager assistant then creates at most one open task per finding. A person decides what to do.",
+  "reports": "A weekly report is emailed to the owner. Automatic sending to anyone else is switched off.",
+  "files": {
+    "code-samples/manager.ts": "d6d686d5ce5cc089",
+    "code-samples/seo-agent-rule.ts": "d1629e568fac2954"
+  }
+}
